@@ -1,0 +1,23 @@
+SubmissionNumber#=%=#3
+FinalPaperTitle#=%=#Speech Recognition and Synthesis Technologies Applied to Preservation and Revitalization of the Ainu Language
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#5
+CopyrightSigned#=%=#Tatsuya Kawahara
+JobTitle#==#
+Organization#==#
+Abstract#==#This paper gives an overview of our activities in developing automatic speech recognition (ASR) and text-to-speech (TTS) systems for the preservation and revitalization of the Ainu language, once spoken in the Hokkaido area of Japan, and listed as "severely endangered" of extinction.  With a large pretrained model, a high-performing ASR system can be trained even with five hours of speech from a few speakers. It has been used to streamline the transcription and archiving of old recordings.  A TTS system is also developed and used for revitalizing the speech of old folktales whose audio is missing. It is also used to provide a reference for speaking practice for new Ainu speakers. Speech technologies are important for endangered languages because their cultures have typically been passed down orally, and our efforts will be useful for passing them on to the future.
+Author{1}{Firstname}#=%=#Tatsuya
+Author{1}{Lastname}#=%=#Kawahara
+Author{1}{Username}#=%=#kawahara
+Author{1}{Orcid}#=%=#0000-0002-2686-2296
+Author{1}{Email}#=%=#kawahara@i.kyoto-u.ac.jp
+Author{1}{Affiliation}#=%=#Kyoto University
+Author{2}{Firstname}#=%=#Kohei
+Author{2}{Lastname}#=%=#Matsuura
+Author{2}{Username}#=%=#komats
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#matsuura@sap.ist.i.kyoto-u.ac.jp
+Author{2}{Affiliation}#=%=#Kyoto University
+
+==========
+èéáğö

@@ -1,0 +1,27 @@
+SubmissionNumber#=%=#12
+FinalPaperTitle#=%=#Digital posters: Publishing Gurindji plant and animal poster content as websites using an open-source template-based RO-Crate preview tool
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#7
+CopyrightSigned#=%=#BEN FOLEY
+JobTitle#==#
+Organization#==#
+Abstract#==#Bringing together Gurindji language material from an award-winning poster series and an existing website tool, our work demonstrates the benefits arising from packaging existing language material according to the RO-Crate standard. We describe a relatively fast, low-cost, low-maintenance and long-lasting method of publishing language content online with data in RO-Crate format. The production leverages the prior work done in collating content, requiring minimal further work to reformat and republish for online publication. Four websites were built using this method.
+Author{1}{Firstname}#=%=#Ben
+Author{1}{Lastname}#=%=#Foley
+Author{1}{Username}#=%=#b.foley
+Author{1}{Orcid}#=%=#https://orcid.org/0000-0003-0879-9251
+Author{1}{Email}#=%=#b.foley@uq.edu.au
+Author{1}{Affiliation}#=%=#University of Queensland
+Author{2}{Firstname}#=%=#Abigail
+Author{2}{Lastname}#=%=#Davis
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#abigail.davis@student.uq.edu.au
+Author{2}{Affiliation}#=%=#University of Queensland
+Author{3}{Firstname}#=%=#Felicity
+Author{3}{Lastname}#=%=#Meakins
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#f.meakins@uq.edu.au
+Author{3}{Affiliation}#=%=#University of Queensland
+
+==========
+èéáğö

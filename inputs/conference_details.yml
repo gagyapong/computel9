@@ -1,0 +1,23 @@
+anthology_venue_id: computel
+book_title: Proceedings of the Ninth Workshop on the Use of Computational Methods in
+  the Study of Endangered Languages (ComputEL-9)
+cover_subtitle: Proceedings of the Workshop
+volume_name: "1"
+editors:
+- first_name: Godfred
+  last_name: Agyapong
+- first_name: Sarah
+  last_name: Moeller
+- first_name: Antti
+  last_name: Arppe
+- first_name: Ali
+  last_name: Marashian
+- first_name: Daisy
+  last_name: Rosenblum
+end_date: 2026-07-04
+event_name: Ninth Workshop on the Use of Computational Methods in the Study of Endangered
+  Languages
+isbn: 979-8-89176-422-4
+location: San Diego, California, USA
+publisher: Association for Computational Linguistics
+start_date: 2026-07-04

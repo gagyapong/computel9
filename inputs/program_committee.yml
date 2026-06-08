@@ -1,0 +1,664 @@
+- entries:
+  - dblp_id: ''
+    emails: smoeller@ufl.edu
+    first_name: Sarah
+    google_scholar_id: https://scholar.google.com/citations?user=noq07SMAAAAJ&hl=en
+    homepage: ''
+    institution: University of Florida
+    last_name: Moeller
+    name: Sarah Moeller
+    orcid: https://orcid.org/my-orcid?orcid=0000-0003-3612-2811
+    semantic_scholar_id: https://www.semanticscholar.org/author/Sarah-R.-Moeller/39107010
+    username: sarahrm
+  - dblp_id: ''
+    emails: gagyapong@ufl.edu
+    first_name: Godfred
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Agyapong
+    name: Godfred Agyapong
+    orcid: ''
+    semantic_scholar_id: ''
+    username: gagyapong
+  - dblp_id: ''
+    emails: antti.arppe@iki.fi
+    first_name: Antti
+    google_scholar_id: https://scholar.google.com/citations?user=p18NrqgAAAAJ&hl=en
+    homepage: ''
+    institution: University of Alberta
+    last_name: Arppe
+    name: Antti Arppe
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Antti-Arppe/2587266
+    username: aarppe
+  - dblp_id: ''
+    emails: ali.marashian@colorado.edu
+    first_name: Ali
+    google_scholar_id: jEHAaOYAAAAJ&hl
+    homepage: ''
+    institution: University of Colorado Boulder
+    last_name: Marashian
+    name: Ali Marashian
+    orcid: ''
+    semantic_scholar_id: ''
+    username: ali_marashian
+  role: Chairs
+- entries:
+  - dblp_id: ''
+    emails: abney@umich.edu
+    first_name: Steven
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Michigan
+    last_name: Abney
+    name: Steven Abney
+    orcid: ''
+    semantic_scholar_id: ''
+    username: abney
+  - dblp_id: ''
+    emails: antonis@gmu.edu
+    first_name: Antonios
+    google_scholar_id: g_G_SNAAAAAJ
+    homepage: ''
+    institution: George Mason University
+    last_name: Anastasopoulos
+    name: Antonios Anastasopoulos
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Antonios-Anastasopoulos/49513989
+    username: aanastas
+  - dblp_id: ''
+    emails: revitalizationtech@gmail.com
+    first_name: Pt
+    google_scholar_id: ''
+    homepage: ''
+    institution: Revitalization Technology
+    last_name: Anderson
+    name: Pt Anderson
+    orcid: ''
+    semantic_scholar_id: ''
+    username: revitalizationtech
+  - dblp_id: ''
+    emails: martin@kamusi.org
+    first_name: Martin
+    google_scholar_id: https://scholar.google.com/citations?user=nT9TVa8AAAAJ&hl=en
+    homepage: ''
+    institution: Kamusi Project International
+    last_name: Benjamin
+    name: Martin Benjamin
+    orcid: https://orcid.org/0000-0002-1883-9010
+    semantic_scholar_id: https://www.semanticscholar.org/author/Martin-Benjamin/2065689530
+    username: malangali
+  - dblp_id: ''
+    emails: maameamoawah@gmail.com
+    first_name: Francisca
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Benyarku
+    name: Francisca Benyarku
+    orcid: ''
+    semantic_scholar_id: ''
+    username: franca_23
+  - dblp_id: ''
+    emails: blaine.t.billings@gmail.com
+    first_name: Blaine
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Hawaii at Manoa
+    last_name: Billings
+    name: Blaine Billings
+    orcid: ''
+    semantic_scholar_id: ''
+    username: blainetb
+  - dblp_id: ''
+    emails: steven.bird@cdu.edu.au
+    first_name: Steven
+    google_scholar_id: xoyloJAAAAAJ
+    homepage: ''
+    institution: Charles Darwin University
+    last_name: Bird
+    name: Steven Bird
+    orcid: https://orcid.org/0000-0003-3782-7733
+    semantic_scholar_id: https://www.semanticscholar.org/author/Steven-Bird/21308992
+    username: stevenbird
+  - dblp_id: ''
+    emails: christopher.cox@carleton.ca
+    first_name: Christopher
+    google_scholar_id: ''
+    homepage: ''
+    institution: Carleton University
+    last_name: Cox
+    name: Christopher Cox
+    orcid: https://orcid.org/0000-0001-7406-5948
+    semantic_scholar_id: n/a
+    username: cdcox
+  - dblp_id: ''
+    emails: abteen.ebrahimi@colorado.edu
+    first_name: Abteen
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Colorado, Boulder
+    last_name: Ebrahimi
+    name: Abteen Ebrahimi
+    orcid: ''
+    semantic_scholar_id: '146057134'
+    username: abteen.ebrahimi
+  - dblp_id: ''
+    emails: tim.geng.cuhk@gmail.com
+    first_name: Mengzhe
+    google_scholar_id: ''
+    homepage: ''
+    institution: National Research Council Canada
+    last_name: Geng
+    name: Mengzhe Geng
+    orcid: ''
+    semantic_scholar_id: ''
+    username: tim.geng.cuhk
+  - dblp_id: ''
+    emails: lgessler@iu.edu
+    first_name: Luke
+    google_scholar_id: ppYCkqgAAAAJ
+    homepage: ''
+    institution: Indiana University Bloomington
+    last_name: Gessler
+    name: Luke Gessler
+    orcid: https://orcid.org/0000-0002-4996-9045
+    semantic_scholar_id: ''
+    username: lgessler
+  - dblp_id: ''
+    emails: michael.ginn@colorado.edu
+    first_name: Michael
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Colorado
+    last_name: Ginn
+    name: Michael Ginn
+    orcid: ''
+    semantic_scholar_id: ''
+    username: michaelginn
+  - dblp_id: ''
+    emails: jcgood@buffalo.edu
+    first_name: Jeff
+    google_scholar_id: ''
+    homepage: ''
+    institution: University at Buffalo
+    last_name: Good
+    name: Jeff Good
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Jeff-Good/2006244827
+    username: jcgood
+  - dblp_id: ''
+    emails: chris.hammerly@ubc.ca
+    first_name: Christopher
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of British Columbia
+    last_name: Hammerly
+    name: Christopher Hammerly
+    orcid: 0000-0001-8270-5773
+    semantic_scholar_id: ''
+    username: cmhammerly
+  - dblp_id: ''
+    emails: galvin@ualberta.ca
+    first_name: Atticus
+    google_scholar_id: ''
+    homepage: ''
+    institution: Independent Scholar
+    last_name: Harrigan
+    name: Atticus Harrigan
+    orcid: ''
+    semantic_scholar_id: ''
+    username: galvin
+  - dblp_id: ''
+    emails: rehenke@wisc.edu
+    first_name: Ryan
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Wisconsin–Madison
+    last_name: Henke
+    name: Ryan Henke
+    orcid: ''
+    semantic_scholar_id: ''
+    username: rehenke
+  - dblp_id: ''
+    emails: holton@hawaii.edu
+    first_name: Gary
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Hawaii
+    last_name: Holton
+    name: Gary Holton
+    orcid: ''
+    semantic_scholar_id: ''
+    username: holton
+  - dblp_id: ''
+    emails: dhd@ecolingui.ca
+    first_name: David
+    google_scholar_id: dMjIV1oAAAAJ
+    homepage: ''
+    institution: Independent Researcher
+    last_name: H u g g i n s - D a i n e s
+    name: David H u g g i n s - D a i n e s
+    orcid: https://orcid.org/0009-0009-9651-7429
+    semantic_scholar_id: ''
+    username: dhd
+  - dblp_id: ''
+    emails: anna@anna-kazantseva.com
+    first_name: Anna
+    google_scholar_id: ''
+    homepage: ''
+    institution: National Research Council Canada
+    last_name: Kazantseva
+    name: Anna Kazantseva
+    orcid: ''
+    semantic_scholar_id: ''
+    username: ankazant
+  - dblp_id: ''
+    emails: frantisek.kratochvil@upol.cz
+    first_name: Frantisek
+    google_scholar_id: https://scholar.google.com/citations?user=0eCIB3wAAAAJ&hl=en
+    homepage: ''
+    institution: Palacky University Olomouc
+    last_name: Kratochvil
+    name: Frantisek Kratochvil
+    orcid: 0000-0003-2995-058X
+    semantic_scholar_id: https://www.semanticscholar.org/author/Franti%C5%A1ek-Kratochvil/4438531
+    username: frantisek.kratochvil
+  - dblp_id: ''
+    emails: rolandewkuhn@gmail.com
+    first_name: Roland
+    google_scholar_id: https://scholar.google.com/citations?user=DLDSL-AAAAAJ&hl=en
+    homepage: ''
+    institution: National Research Council of Canada
+    last_name: Kuhn
+    name: Roland Kuhn
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Roland-Kuhn/143937779
+    username: roland_kuhn
+  - dblp_id: ''
+    emails: letan.dhcn@gmail.com
+    first_name: Ngoc Tan
+    google_scholar_id: ''
+    homepage: ''
+    institution: Universite du Quebec a Montreal
+    last_name: Le
+    name: Ngoc Tan Le
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Ngoc-Tan-Le/25261002
+    username: letan
+  - dblp_id: ''
+    emails: leferran@bc.edu
+    first_name: Éric
+    google_scholar_id: ''
+    homepage: ''
+    institution: Boston College
+    last_name: Le Ferrand
+    name: Éric Le Ferrand
+    orcid: ''
+    semantic_scholar_id: ''
+    username: leferrae
+  - dblp_id: ''
+    emails: levow@uw.edu
+    first_name: G i n a - A n n e
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Washington
+    last_name: Levow
+    name: G i n a - A n n e Levow
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Gina-Anne-Levow/1733034
+    username: levow
+  - dblp_id: ''
+    emails: liu.ying@ufl.edu
+    first_name: Zoey
+    google_scholar_id: ''
+    homepage: ''
+    institution: Department of Linguistics, University of Florida
+    last_name: Liu
+    name: Zoey Liu
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/Zoey-Liu/2109308254
+    username: zoeyliu
+  - dblp_id: ''
+    emails: olga.lovick@usask.ca
+    first_name: Olga
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Saskatchewan
+    last_name: Lovick
+    name: Olga Lovick
+    orcid: https://orcid.org/ 0000-0001-5668-8789
+    semantic_scholar_id: https://www.semanticscholar.org/author/Olga-Lovick/3448585?sort=influence
+    username: olovick
+  - dblp_id: ''
+    emails: msamogh@gmail.com
+    first_name: Amogh
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Mannekote
+    name: Amogh Mannekote
+    orcid: ''
+    semantic_scholar_id: ''
+    username: msamogh
+  - dblp_id: ''
+    emails: mcdonn@hawaii.edu
+    first_name: Bradley
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Hawai‘i at Mānoa
+    last_name: Mcdonnell
+    name: Bradley Mcdonnell
+    orcid: https://orcid.org/0000-0001-6422-2022
+    semantic_scholar_id: ''
+    username: mcdonnell
+  - dblp_id: ''
+    emails: alexis.michaud@cnrs.fr
+    first_name: Alexis
+    google_scholar_id: https://scholar.google.fr/citations?user=s_yL_WIAAAAJ
+    homepage: ''
+    institution: CNRS - LACITO
+    last_name: Michaud
+    name: Alexis Michaud
+    orcid: https://orcid.org/0000-0003-1165-2680
+    semantic_scholar_id: https://www.semanticscholar.org/author/Alexis-Michaud/39720748
+    username: alexismichaud
+  - dblp_id: ''
+    emails: steven.moran@unine.ch
+    first_name: Steven
+    google_scholar_id: https://scholar.google.com/citations?user=PpTOh08AAAAJ&hl=en
+    homepage: ''
+    institution: University of Neuchâtel
+    last_name: Moran
+    name: Steven Moran
+    orcid: 0000-0002-3969-6549
+    semantic_scholar_id: https://www.semanticscholar.org/author/Steven-Moran/1491479767
+    username: steve
+  - dblp_id: ''
+    emails: saliha.muradoglu@anu.edu.au
+    first_name: Saliha
+    google_scholar_id: OzLQ9HwAAAAJ&hl
+    homepage: ''
+    institution: The Australian National University
+    last_name: Muradoglu
+    name: Saliha Muradoglu
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org/author/S.-Muradoglu/1768223753
+    username: smuradoglu
+  - dblp_id: ''
+    emails: 1163925remo@gmail.com
+    first_name: Remo
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Arizona
+    last_name: Nitschke
+    name: Remo Nitschke
+    orcid: ''
+    semantic_scholar_id: ''
+    username: nitsch
+  - dblp_id: ''
+    emails: c.okocha@ufl.edu
+    first_name: Chibuzor
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Okocha
+    name: Chibuzor Okocha
+    orcid: ''
+    semantic_scholar_id: ''
+    username: chibu123
+  - dblp_id: ''
+    emails: alexis.palmer@colorado.edu
+    first_name: Alexis
+    google_scholar_id: NVxAbD8AAAAJ
+    homepage: ''
+    institution: University of Colorado Boulder
+    last_name: Palmer
+    name: Alexis Palmer
+    orcid: https://orcid.org/0000-0001-5071-3090
+    semantic_scholar_id: https://www.semanticscholar.org/author/Alexis-Palmer/6214002
+    username: apalmer
+  - dblp_id: ''
+    emails: aidan.pine@nrc-cnrc.gc.ca
+    first_name: Aidan
+    google_scholar_id: ''
+    homepage: ''
+    institution: National Research Council Canada
+    last_name: Pine
+    name: Aidan Pine
+    orcid: ''
+    semantic_scholar_id: ''
+    username: apine
+  - dblp_id: ''
+    emails: tommi.pirinen@uit.no
+    first_name: Flammie
+    google_scholar_id: https://scholar.google.de/citations?user=XNOLAagAAAAJ&hl=fi
+    homepage: ''
+    institution: UiT Norgga Árktalaš universitehta
+    last_name: Pirinen
+    name: Flammie Pirinen
+    orcid: https://orcid.org/0000-0003-1207-5395
+    semantic_scholar_id: https://www.semanticscholar.org/author/Tommi-A.-Pirinen/1823491
+    username: tapirine
+  - dblp_id: ''
+    emails: emilypx@gmail.com
+    first_name: Emily
+    google_scholar_id: https://scholar.google.com/citations?user=emilyprudhommeaux&user=9Lmv4joAAAAJ
+    homepage: ''
+    institution: Boston College
+    last_name: Prud'hommeaux
+    name: Emily Prud'hommeaux
+    orcid: https://orcid.org/my-orcid?orcid=0000-0003-3318-892X
+    semantic_scholar_id: https://www.semanticscholar.org/author/Emily-Tucker-Prud'hommeaux/1401154472
+    username: emctucker
+  - dblp_id: ''
+    emails: karthick1988.nara@gmail.com
+    first_name: Karthick Narayanan
+    google_scholar_id: ''
+    homepage: ''
+    institution: Krea University
+    last_name: Ramakrishnan
+    name: Karthick Narayanan Ramakrishnan
+    orcid: ''
+    semantic_scholar_id: ''
+    username: karthick1988
+  - dblp_id: ''
+    emails: daisy.rosenblum@ubc.ca
+    first_name: Daisy
+    google_scholar_id: ''
+    homepage: ''
+    institution: UBC
+    last_name: Rosenblum
+    name: Daisy Rosenblum
+    orcid: ''
+    semantic_scholar_id: ''
+    username: daisy.rosenblum
+  - dblp_id: ''
+    emails: elizabeth.salesky@gmail.com
+    first_name: Elizabeth
+    google_scholar_id: https://scholar.google.com/citations?user=9I7TjgMAAAAJ&hl=en
+    homepage: ''
+    institution: Johns Hopkins University
+    last_name: Salesky
+    name: Elizabeth Salesky
+    orcid: https://orcid.org/0000-0001-6765-1447
+    semantic_scholar_id: https://www.semanticscholar.org/author/Elizabeth-Salesky/3448427
+    username: esalesky
+  - dblp_id: ''
+    emails: emmanuel.schang@univ-orleans.fr
+    first_name: Emmanuel
+    google_scholar_id: ''
+    homepage: ''
+    institution: Université d'Orléans
+    last_name: Schang
+    name: Emmanuel Schang
+    orcid: ''
+    semantic_scholar_id: ''
+    username: emmanuel.schang
+  - dblp_id: ''
+    emails: yves.scherrer@ifi.uio.no
+    first_name: Yves
+    google_scholar_id: SyQu88MAAAAJ
+    homepage: ''
+    institution: University of Oslo
+    last_name: Scherrer
+    name: Yves Scherrer
+    orcid: https://orcid.org/0000-0001-5247-5073
+    semantic_scholar_id: https://www.semanticscholar.org/author/Yves-Scherrer/3080637
+    username: yvesscherrer
+  - dblp_id: ''
+    emails: dowobeha@gmail.com
+    first_name: Lane
+    google_scholar_id: https://scholar.google.com/citations?user=J8a1zEwAAAAJ
+    homepage: ''
+    institution: University of Alaska Fairbanks
+    last_name: Schwartz
+    name: Lane Schwartz
+    orcid: https://orcid.org/0000-0003-2609-8133
+    semantic_scholar_id: https://scholar.google.com/citations?user=J8a1zEwAAAAJ&hl=en
+    username: dowobeha
+  - dblp_id: ''
+    emails: seyfeddinipur@bbaw.de
+    first_name: Mandana
+    google_scholar_id: ''
+    homepage: ''
+    institution: Endangered Languages Archive
+    last_name: Seyfeddinipur
+    name: Mandana Seyfeddinipur
+    orcid: ''
+    semantic_scholar_id: ''
+    username: seyfeddinipur
+  - dblp_id: ''
+    emails: bhargav.shandilya@colorado.edu
+    first_name: Bhargav
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Colorado Boulder
+    last_name: Shandilya
+    name: Bhargav Shandilya
+    orcid: ''
+    semantic_scholar_id: ''
+    username: bhargavns
+  - dblp_id: ''
+    emails: gary_simons@sil.org
+    first_name: Gary
+    google_scholar_id: https://scholar.google.com/citations?user=padq8s4AAAAJ&hl=en
+    homepage: ''
+    institution: SIL Global
+    last_name: Simons
+    name: Gary Simons
+    orcid: https://orcid.org/0000-0002-9858-4088
+    semantic_scholar_id: https://www.semanticscholar.org/author/Gary-F.-Simons/2239014
+    username: gary_simons
+  - dblp_id: ''
+    emails: divyansh.singh@ufl.edu
+    first_name: Divyansh
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Singh
+    name: Divyansh Singh
+    orcid: ''
+    semantic_scholar_id: ''
+    username: divyansh77
+  - dblp_id: ''
+    emails: sonalsinha2612@gmail.com
+    first_name: Sonal
+    google_scholar_id: ''
+    homepage: ''
+    institution: Indian Institute of Technology, Johdpur, India.
+    last_name: Sinha
+    name: Sonal Sinha
+    orcid: ''
+    semantic_scholar_id: ''
+    username: sonalsinha
+  - dblp_id: ''
+    emails: rws@xoba.com
+    first_name: Richard
+    google_scholar_id: https://scholar.google.com/citations?user=LNDGglkAAAAJ&hl=en
+    homepage: ''
+    institution: Sakana.ai
+    last_name: Sproat
+    name: Richard Sproat
+    orcid: 0000-0002-9040-5196
+    semantic_scholar_id: https://www.semanticscholar.org/search?q=Richard%20Sproat&sort=relevance
+    username: rws
+  - dblp_id: ''
+    emails: meiraba@gmail.com
+    first_name: Meiraba
+    google_scholar_id: ''
+    homepage: ''
+    institution: Manipur University
+    last_name: Takhellambam
+    name: Meiraba Takhellambam
+    orcid: ''
+    semantic_scholar_id: ''
+    username: meiraba
+  - dblp_id: ''
+    emails: thien@unimelb.edu.au
+    first_name: Nick
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Melbourne
+    last_name: Thieberger
+    name: Nick Thieberger
+    orcid: 0000-0001-8797-1018
+    semantic_scholar_id: ''
+    username: thien
+  - dblp_id: ''
+    emails: paul.trilsbeek@mpi.nl
+    first_name: Paul
+    google_scholar_id: ''
+    homepage: ''
+    institution: Max Planck Institute for Psycholinguistics
+    last_name: Trilsbeek
+    name: Paul Trilsbeek
+    orcid: ''
+    semantic_scholar_id: ''
+    username: paul.trilsbeek
+  - dblp_id: ''
+    emails: dvanesch@google.com
+    first_name: Daan
+    google_scholar_id: yf3dVrEAAAAJ
+    homepage: ''
+    institution: Google Research
+    last_name: Van Esch
+    name: Daan Van Esch
+    orcid: ''
+    semantic_scholar_id: https://www.semanticscholar.org./author/D.-Esch/8775666
+    username: dvanesch
+  - dblp_id: ''
+    emails: linda.wiechetek@uit.no
+    first_name: Linda
+    google_scholar_id: ''
+    homepage: ''
+    institution: UiT Norgga árktálaš universitehta
+    last_name: Wiechetek
+    name: Linda Wiechetek
+    orcid: ''
+    semantic_scholar_id: ''
+    username: linda.wiechetek
+  - dblp_id: ''
+    emails: kyamoah@ufl.edu
+    first_name: Kweku
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Yamoah
+    name: Kweku Yamoah
+    orcid: ''
+    semantic_scholar_id: ''
+    username: kayems
+  - dblp_id: ''
+    emails: boruizhang@ufl.edu
+    first_name: Borui
+    google_scholar_id: ''
+    homepage: ''
+    institution: University of Florida
+    last_name: Zhang
+    name: Borui Zhang
+    orcid: ''
+    semantic_scholar_id: ''
+    username: boruizhang
+  role: Program Committee

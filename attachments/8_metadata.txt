@@ -1,0 +1,23 @@
+SubmissionNumber#=%=#8
+FinalPaperTitle#=%=#An Interactive System for Generating Revisable Grammar Lessons for Extremely Low-Resource Languages Without Expert Annotation
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#11
+CopyrightSigned#=%=#Sebastien Christian
+JobTitle#==#
+Organization#==#
+Abstract#==#Endangered-language teaching often faces two practical bottlenecks: the scarcity of experts able to produce pedagogical grammars, and the dependence of most approaches on expert linguistic annotation. 
+
+We present a human-in-the-loop system for extremely low-resource languages that addresses both constraints by combining lightweight concept-based annotation, typological inference, structured sentence-pair augmentation, document retrieval, and constrained language model generation. Rather than aiming to produce definitive grammatical descriptions, the system generates revisable grammar lesson drafts grounded in heterogeneous evidence, including elicited sentence pairs, free translation pairs, and descriptive documents. 
+
+The interface is designed so that speakers, teachers, and other language practitioners without formal linguistic training can contribute usable data, inspect intermediate inferences, control source selection and generate draft grammar lessons. 
+
+We describe the architecture, user workflows, and initial deployment experience in real-world revitalization settings. The contribution of the paper is an implemented workflow for early pedagogical draft generation under extreme data scarcity, not a controlled evaluation of pedagogical effectiveness.
+Author{1}{Firstname}#=%=#Sebastien J.
+Author{1}{Lastname}#=%=#Christian
+Author{1}{Username}#=%=#alterfero
+Author{1}{Orcid}#=%=#
+Author{1}{Email}#=%=#alterfero@gmail.com
+Author{1}{Affiliation}#=%=#University of French Polynesia
+
+==========
+èéáğö

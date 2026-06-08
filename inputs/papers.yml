@@ -1,0 +1,1002 @@
+- abstract: 'While machine learning approaches dominate contemporary NLP research,
+    a critical gap exists between published models and tools actually used by target
+    communities (Gessler \& von der Wense, 2024). This paper presents two morphological
+    parsers for Media Lengua (ISO 639-3: mue), an endangered mixed language of Ecuador,
+    demonstrating that a JavaScript rule-based system (98.6\% accuracy) can outperform
+    a CRF model (95.7\% F1) while offering immediate community accessibility.
+
+    Not all language structures permit straightforward rule-based parsing; however,
+    when a language''s morphology allows for this approach with competitive accuracy,
+    we argue that it should be preferred for its practical advantages: immediate browser-based
+    deployment, transparency, zero infrastructure requirements, and long-term maintainability.
+    Our rule-based parser runs entirely in the browser, is freely available online,
+    and can be adapted to other Quechuan languages. In contrast, while the CRF model
+    performs well on benchmarks, it requires additional infrastructure to become accessible.
+
+    Our comparison highlights the need to evaluate NLP tools not only on accuracy
+    metrics but also on accessibility and real-world adoption, which is particularly
+    crucial for endangered language communities where sustainable, community-accessible
+    tools can support language documentation, education, and revitalization.'
+  attachments:
+  - file: 2_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: stewart.jesse@usask.ca
+    first_name: Jesse
+    institution: University of Saskatchewan
+    last_name: Stewart
+    name: Jesse Stewart
+    username: dzesistuert
+  - emails: olk312@usask.ca
+    first_name: Olga
+    institution: University of Saskatchewan
+    last_name: Kriukova
+    name: Olga Kriukova
+    username: olk312
+  decision: Accept to main conference
+  end_page: 9
+  file: 2.pdf
+  id: '2'
+  num_pages: 9
+  start_page: 1
+  title: 'Morphological Parsing for Media Lengua: When Accessibility Matters More
+    Than State-of-the-Art'
+- abstract: This paper gives an overview of our activities in developing automatic
+    speech recognition (ASR) and text-to-speech (TTS) systems for the preservation
+    and revitalization of the Ainu language, once spoken in the Hokkaido area of Japan,
+    and listed as "severely endangered" of extinction.  With a large pretrained model,
+    a high-performing ASR system can be trained even with five hours of speech from
+    a few speakers. It has been used to streamline the transcription and archiving
+    of old recordings.  A TTS system is also developed and used for revitalizing the
+    speech of old folktales whose audio is missing. It is also used to provide a reference
+    for speaking practice for new Ainu speakers. Speech technologies are important
+    for endangered languages because their cultures have typically been passed down
+    orally, and our efforts will be useful for passing them on to the future.
+  attachments:
+  - file: 3_metadata.txt
+    type: Supplementary Material
+  - file: 3_LaTeXSource.docx
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: kawahara@i.kyoto-u.ac.jp
+    first_name: Tatsuya
+    institution: Kyoto University
+    last_name: Kawahara
+    name: Tatsuya Kawahara
+    username: kawahara
+  - emails: matsuura@sap.ist.i.kyoto-u.ac.jp
+    first_name: Kohei
+    institution: Kyoto University
+    last_name: Matsuura
+    name: Kohei Matsuura
+    username: komats
+  decision: Accept to main conference
+  end_page: 14
+  file: 3.pdf
+  id: '3'
+  num_pages: 5
+  start_page: 10
+  title: Speech Recognition and Synthesis Technologies Applied to Preservation and
+    Revitalization of the Ainu Language
+- abstract: "While several pre-trained multilingual models are actively used for fine-tuning\
+    \ on under-resourced and endangered languages, it remains unclear which architectures\
+    \ perform better and what factors explain their varying performance across languages.\
+    \ Although this question may be less pressing for languages with adequate resources,\
+    \ it is critical for endangered language communities, where limited time and funding\
+    \ to experiment with multiple model options are available (Jimerson et al., 2023).\
+    \ We compare the performance of two ASR architectures, Wav2Vec2 and Whisper, on\
+    \ a D\xEBn\xEB S\u0173\u0142\u0131n\xE9 dataset. This language and dataset present\
+    \ several challenges common to under-resourced and endangered languages: unstandardized\
+    \ orthography, pronunciation variation, and phonological and morphosyntactic structures\
+    \ that differ from the major languages represented in the multilingual datasets\
+    \ used for pre-training large ASR models. Although Wav2Vec2 reportedly outperforms\
+    \ Whisper in low-resource settings (see e.g., Coto-Solano et al., 2024; Nahabwe\
+    \ et al., 2025; Williams et al., 2023), our study shows that Whisper yields significantly\
+    \ better results on the D\xEBn\xEB S\u0173\u0142\u0131n\xE9 dataset. These findings\
+    \ suggest that model performance may depend not only on architecture, dataset\
+    \ size, or typological features of language, but also on dataset-specific characteristics.\
+    \ In our case, Whisper showed better adaptability to a dataset with inconsistent\
+    \ spelling and pronunciation. Further verification across similarly inconsistent\
+    \ datasets is required to assess the generalizability of this result."
+  attachments:
+  - file: 6_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: olk312@usask.ca
+    first_name: Olga
+    institution: University of Saskatchewan
+    last_name: Kriukova
+    name: Olga Kriukova
+    username: olk312
+  - emails: antti.arppe@iki.fi
+    first_name: Antti
+    institution: University of Alberta
+    last_name: Arppe
+    name: Antti Arppe
+    username: aarppe
+  - emails: olga.lovick@usask.ca
+    first_name: Olga
+    institution: University of Saskatchewan
+    last_name: Lovick
+    name: Olga Lovick
+    username: olovick
+  decision: Accept to main conference
+  end_page: 25
+  file: 6.pdf
+  id: '6'
+  num_pages: 11
+  start_page: 15
+  title: "Choosing an ASR model for D\xEBn\xEB S\u0173\u0142\u0131n\xE9: Navigating\
+    \ polysynthesis and unstandardized orthography"
+- abstract: "Endangered-language teaching often faces two practical bottlenecks: the\
+    \ scarcity of experts able to produce pedagogical grammars, and the dependence\
+    \ of most approaches on expert linguistic annotation. \n\nWe present a human-in-the-loop\
+    \ system for extremely low-resource languages that addresses both constraints\
+    \ by combining lightweight concept-based annotation, typological inference, structured\
+    \ sentence-pair augmentation, document retrieval, and constrained language model\
+    \ generation. Rather than aiming to produce definitive grammatical descriptions,\
+    \ the system generates revisable grammar lesson drafts grounded in heterogeneous\
+    \ evidence, including elicited sentence pairs, free translation pairs, and descriptive\
+    \ documents. \n\nThe interface is designed so that speakers, teachers, and other\
+    \ language practitioners without formal linguistic training can contribute usable\
+    \ data, inspect intermediate inferences, control source selection and generate\
+    \ draft grammar lessons. \n\nWe describe the architecture, user workflows, and\
+    \ initial deployment experience in real-world revitalization settings. The contribution\
+    \ of the paper is an implemented workflow for early pedagogical draft generation\
+    \ under extreme data scarcity, not a controlled evaluation of pedagogical effectiveness."
+  attachments:
+  - file: 8_metadata.txt
+    type: Supplementary Material
+  - file: 8_LaTeXSource.zip
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: alterfero@gmail.com
+    first_name: Sebastien
+    institution: University of French Polynesia
+    last_name: Christian
+    name: Sebastien Christian
+    username: alterfero
+  decision: Accept to main conference
+  end_page: 36
+  file: 8.pdf
+  id: '8'
+  num_pages: 11
+  start_page: 26
+  title: An Interactive System for Generating Revisable Grammar Lessons for Extremely
+    Low-Resource Languages Without Expert Annotation
+- abstract: We conduct Automatic speech recognition (ASR) experiments on the Common
+    Voice Spontaneous Speech dataset by Mozilla Data Collective, consisting of 21
+    low-resource languages across four continents of the world. We fine-tune popular
+    multilingual speech models on all languages of this dataset, and observe that
+    while a single-best-model solution doesn't exist, the Massively Multilingual Speech
+    model and Whisper achieve superior performance on certain languages. Through n-gram
+    language modeling decoding experiments, we observe a significant improvement in
+    error rate over greedy decoding by up to 27.3\%. We follow our experiments with
+    a close linguistic error analysis of the best performing models on Scots (sco)
+    and Nubi (kcn) - two of the languages in our dataset, with very little prior audio
+    and text modeling research. We highlight the morphosyntactic errors induced during
+    speech recognition and perform a holistic analysis of these languages. We finally
+    advocate for the importance of building efficient and accurate ASR tools for modeling
+    speech in endangered languages with scarce resources, and their applications to
+    language revitalization, language learning assistance, and accessibility.
+  attachments:
+  - file: 11_metadata.txt
+    type: Supplementary Material
+  - file: 11_LaTeXSource.zip
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: vitthal1@uw.edu
+    first_name: Vitthal
+    institution: University of Washington
+    last_name: Bhandari
+    name: Vitthal Bhandari
+    username: vitthalbhandari
+  - emails: tiyakr@uw.edu
+    first_name: Tiya
+    institution: University of Washington
+    last_name: Kumar
+    name: Tiya Kumar
+    username: ''
+  - emails: mulhernk@uw.edu
+    first_name: Katharine
+    institution: University of Washington
+    last_name: Mulhern
+    name: Katharine Mulhern
+    username: ''
+  decision: Accept to main conference
+  end_page: 54
+  file: 11.pdf
+  id: '11'
+  num_pages: 18
+  start_page: 37
+  title: 'Voices from the Margins: Modeling Linguistic Diversity in Spontaneous Speech
+    for Low-Resource Languages'
+- abstract: Bringing together Gurindji language material from an award-winning poster
+    series and an existing website tool, our work demonstrates the benefits arising
+    from packaging existing language material according to the RO-Crate standard.
+    We describe a relatively fast, low-cost, low-maintenance and long-lasting method
+    of publishing language content online with data in RO-Crate format. The production
+    leverages the prior work done in collating content, requiring minimal further
+    work to reformat and republish for online publication. Four websites were built
+    using this method.
+  attachments:
+  - file: 12_LaTeXSource.zip
+    type: Supplementary Material
+  - file: 12_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: b.foley@uq.edu.au
+    first_name: Ben
+    institution: University of Queensland
+    last_name: Foley
+    name: Ben Foley
+    username: b.foley
+  - emails: abigail.davis@student.uq.edu.au
+    first_name: Abigail
+    institution: University of Queensland
+    last_name: Davis
+    name: Abigail Davis
+    username: ''
+  - emails: f.meakins@uq.edu.au
+    first_name: Felicity
+    institution: University of Queensland
+    last_name: Meakins
+    name: Felicity Meakins
+    username: ''
+  decision: Accept to main conference
+  end_page: 61
+  file: 12.pdf
+  id: '12'
+  num_pages: 7
+  start_page: 55
+  title: 'Digital posters: Publishing Gurindji plant and animal poster content as
+    websites using an open-source template-based RO-Crate preview tool'
+- abstract: "This paper presents a digital ecosystem designed for Avar, a morphologically\
+    \ rich and vulnerable Northeast Caucasian language. Addressing the common bottleneck\
+    \ where lexical resources, corpora, and computational tools are developed in isolation\
+    \ or are entirely absent, we propose the \"generate-verify\" workflow. By developing\
+    \ a scalable, rule-based computational architecture, our system specifically targets\
+    \ the challenges of low-resource settings, overcoming data sparsity to generate\
+    \ over one million inflected forms from a static dictionary of 14,700 entries.\n\
+    \nFurthermore, by coupling morphological generation with corpus verification,\
+    \ we introduce a dynamic method to rapidly analyze and expand endangered language\
+    \ data. This approach transforms static linguistic documentation into active language\
+    \ reclamation tools, supporting dictionary lookup and the creation of silver-standard\
+    \ annotations for downstream NLP. \n\nThe platform also serves as a unified model\
+    \ for the collection, management, and mobilization of fragmented language data,\
+    \ ensuring that the resulting resources are directly accessible and beneficial\
+    \ to the speaker community. \n\nUltimately, AvarLab provides a practical, adaptable\
+    \ pathway for building sustainable digital infrastructure by fostering interaction\
+    \ among documentary linguists, computer scientists, and native speakers."
+  attachments:
+  - file: 13_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: kebed.zagidov@upf.edu
+    first_name: Kebed
+    institution: Universitat Pompeu Fabra
+    last_name: Zagidov
+    name: Kebed Zagidov
+    username: kebed
+  - emails: thomas.brochhagen@upf.edu
+    first_name: Thomas
+    institution: Universitat Pompeu Fabra
+    last_name: Brochhagen
+    name: Thomas Brochhagen
+    username: brochhagen
+  decision: Accept to main conference
+  end_page: 71
+  file: 13.pdf
+  id: '13'
+  num_pages: 10
+  start_page: 62
+  title: 'AvarLab: An Integrated Digital Ecosystem for Avar, a Morphologically Rich
+    Low-Resource Language'
+- abstract: In this short paper, we present the first prototype of a mobile application
+    to help preserve and revitalise the endangered language and cultural heritage
+    of the speakers of Dzardzongke, a Tibetic language spoken in South Mustang, Nepal.
+    With this pilot study, we provide a collaborative and highly accessible solution
+    to revitalisation that has potential for any community interested in preserving
+    their language and culture.
+  attachments:
+  - file: 15_LaTeXSource.zip
+    type: Supplementary Material
+  - file: 15_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: hmc78@cam.ac.uk
+    first_name: Hannah
+    institution: University of Cambridge
+    last_name: Claus
+    name: Hannah Claus
+    username: hannahmclaus
+  - emails: sh2091@cam.ac.uk
+    first_name: Songbo
+    institution: University of Cambridge
+    last_name: Hu
+    name: Songbo Hu
+    username: songbohu
+  - emails: sei31@cam.ac.uk
+    first_name: Emre
+    institution: University of Cambridge
+    last_name: Isik
+    name: Emre Isik
+    username: ''
+  - emails: alk23@cam.ac.uk
+    first_name: Anna
+    institution: University of Cambridge
+    last_name: Korhonen
+    name: Anna Korhonen
+    username: anna.korhonen
+  - emails: wl399@cam.ac.uk
+    first_name: Kitty
+    institution: University of Cambridge
+    last_name: Liu
+    name: Kitty Liu
+    username: ''
+  - emails: mm986@cam.ac.uk
+    first_name: Marieke
+    institution: University of Cambridge
+    last_name: Meelen
+    name: Marieke Meelen
+    username: meelenm
+  decision: Accept to main conference
+  end_page: 79
+  file: 15.pdf
+  id: '15'
+  num_pages: 8
+  start_page: 72
+  title: 'Revitalising Endangered Languages and Cultural Heritage through Language
+    Technology: A Pilot Study for Dzardzongke'
+- abstract: 'Annotation tools are foundational infrastructure for language documentation,
+    yet few comprehensive surveys have evaluated the tool landscape specifically from
+    a documentary linguistics perspective. We survey 98 annotation tools across dimensions
+    critical to language documentation workflows: annotation support, collaboration
+    features, active learning, cost and openness, and institutional sustainability.
+    Of the 44 tools both free and accessible for evaluation, only 15 support morpheme
+    segmentation and glossing, and only 6 combine morphological annotation with remote
+    collaboration at no cost. We identify a structural gap between the current tools
+    and the requirements of field linguists working with endangered and Indigenous
+    languages. While many NLP tools prioritize scalable annotation for high-resource
+    settings, documentary linguists need interlinear glossed text (IGT) support and
+    community-accessible interfaces. We taxonomise the tool landscape, present a multi-dimensional
+    feature matrix, suggest current tools for language documentation, and conclude
+    with concrete recommendations for tool developers and the documentary linguistics
+    community.'
+  attachments:
+  - file: 17_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: cyang33@mail.ubc.ca
+    first_name: Changbing
+    institution: University of British Columbia
+    last_name: Yang
+    name: Changbing Yang
+    username: ycblena
+  - emails: revitalizationtech@gmail.com
+    first_name: Pt
+    institution: Revitalization Technology
+    last_name: Anderson
+    name: Pt Anderson
+    username: revitalizationtech
+  - emails: gagyapong@ufl.edu
+    first_name: Godfred
+    institution: University of Florida
+    last_name: Agyapong
+    name: Godfred Agyapong
+    username: gagyapong
+  - emails: smoeller@ufl.edu
+    first_name: Sarah
+    institution: University of Florida
+    last_name: Moeller
+    name: Sarah Moeller
+    username: sarahrm
+  decision: Accept to main conference
+  end_page: 92
+  file: 17.pdf
+  id: '17'
+  num_pages: 13
+  start_page: 80
+  title: 'Annotation Tools for Language Documentation: A Survey of Capabilities, Gaps,
+    and Morphological Support'
+- abstract: The use of ASR models in endangered language documentation has grown in
+    popularity given the bottleneck of manual speech transcription. Meta's Massively
+    Multilingual Speech (MMS) model is particularly popular for its extensibility
+    to low-resource languages. However, it is mostly trained on read speech data from
+    the Bible, meaning it may not perform well on other domains. We evaluated this
+    model on data collected as part of a larger language documentation and revitalization
+    project focused on Akuzipik, a polysynthetic Alaska Native language. We also finetuned
+    and evaluated the model on a small (\textless{}1h) collection of speech. The original
+    model performed well on a dataset that roughly matched the Bible training data
+    in domain and writing style but struggled on a separate collection of spontaneous
+    speech. Performance on spontaneous speech improved after finetuning on a sample
+    of our full dataset, and error rates reduced less dramatically after finetuning
+    only on read speech. Both finetuning scenarios show promise for future model improvement,
+    especially considering the relative ease of collecting read speech data. This
+    experiment confirms the challenge of transcribing spontaneous speech with the
+    MMS ASR model but provides hope for improving model performance for language documentation
+    purposes, even with scarce data.
+  attachments:
+  - file: 18_metadata.txt
+    type: Supplementary Material
+  - file: 18_LaTeXSource.zip
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: schamb3@gmu.edu
+    first_name: Summer
+    institution: George Mason University
+    last_name: Chambers
+    name: Summer Chambers
+    username: schamb3
+  - emails: sschrei2@gmu.edu
+    first_name: Sylvia
+    institution: George Mason University
+    last_name: Woodrose Schwartz
+    name: Sylvia Woodrose Schwartz
+    username: ''
+  - emails: mkelle21@gmu.edu
+    first_name: Matthew
+    institution: George Mason University
+    last_name: Kelley
+    name: Matthew Kelley
+    username: mckelley
+  - emails: lane.schwartz@alaska.edu
+    first_name: Lane
+    institution: University of Alaska Fairbanks
+    last_name: Woodrose Schwartz
+    name: Lane Woodrose Schwartz
+    username: ''
+  decision: Accept to main conference
+  end_page: 103
+  file: 18.pdf
+  id: '18'
+  num_pages: 11
+  start_page: 93
+  title: Addressing Domain Mismatch in ASR for Akuzipik Language Documentation
+- abstract: "This paper investigates the challenges of low-resource machine translation\
+    \ for \u02BB\u014Clelo Hawai\u02BBi (Hawaiian), a critically endangered Polynesian\
+    \ language. We compile a corpus of publicly available Hawaiian-English bitext\
+    \ and investigate the effectiveness of neural sequence-to-sequence models and\
+    \ large language models for translating Hawaiian. To address data scarcity, we\
+    \ employ various data augmentation techniques, including backtranslation, multilingual\
+    \ training using parallel corpora in related languages, and leveraging dictionary\
+    \ entries. Our experiments demonstrate that multilingual training significantly\
+    \ improves model performance, particularly when incorporating bitext from related\
+    \ Polynesian languages. Fine-tuned large language models were not able to outperform\
+    \ mBART, highlighting that smaller and simpler models are still relevant, especially\
+    \ in low-resource scenarios."
+  attachments:
+  - file: 20_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: nolanv@hawaii.edu
+    first_name: Nolan
+    institution: University of Hawaii at Hilo
+    last_name: Brophy
+    name: Nolan Brophy
+    username: nolanb
+  - emails: wswu@hawaii.edu
+    first_name: Winston
+    institution: University of Hawaii at Hilo
+    last_name: Wu
+    name: Winston Wu
+    username: wswu
+  decision: Accept to main conference
+  end_page: 110
+  file: 20.pdf
+  id: '20'
+  num_pages: 7
+  start_page: 104
+  title: Low-Resource Methods for Hawaiian Machine Translation
+- abstract: 'Creole languages emerged from colonial contact and the slave trade. Although
+    they inherit
+
+    the bulk of their vocabulary from a "lexifier"
+
+    language, they remain classic low-resource
+
+    languages, presenting significant challenges
+
+    for speech technology. This paper explores
+
+    how the abundant resources of a lexifier can
+
+    be leveraged for Creole-specific tools, focusing on Automatic Speech Recognition
+    (ASR).
+
+    Specifically, we use an artificial dataset generated a French-trained Text-to-Speech
+    (TTS)
+
+    model and French datasets to pre-finetune ASR
+
+    models for two French-based Creoles. Our
+
+    results demonstrate that a two-stage training
+
+    setup where models are first trained on artificial datasets leads to substantial
+    performance
+
+    boost for transcribing Creole languages. Additionally, this approach serves as
+    a viable first
+
+    step for ASR development in zero-resource scenarios.'
+  attachments:
+  - file: 21_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: leferran@bc.edu
+    first_name: "\xC9ric"
+    institution: Boston College
+    last_name: Le Ferrand
+    name: "\xC9ric Le Ferrand"
+    username: leferrae
+  - emails: fabiolah@buffalo.edu
+    first_name: Fabiola
+    institution: University at Buffalo
+    last_name: Henri
+    name: Fabiola Henri
+    username: ''
+  decision: Accept to main conference
+  end_page: 117
+  file: 21.pdf
+  id: '21'
+  num_pages: 7
+  start_page: 111
+  title: 'Child Support: Leveraging Lexifiers Resources to Support Creoles ASR'
+- abstract: "Natural Language Processing (NLP) has made significant progress in recent\
+    \ years, largely driven by large-scale pretrained models and vast textual and\
+    \ multimodal corpora. However, these advances remain unevenly distributed, disproportionately\
+    \ benefiting high-resource languages while Indigenous and endangered languages\u2014\
+    especially those employing diverse and less widely supported writing systems\u2014\
+    remain underrepresented. \nThis paper examines the role of writing system diversity\
+    \ in NLP, with a focus on Indigenous and endangered languages. We propose a theoretical\
+    \ framework that accounts for variation across writing systems and its implications\
+    \ for computational modeling. Specifically, we (i) provide an overview of writing\
+    \ system diversity, (ii) synthesize available computational resources, and (iii)\
+    \ present a structured analysis of challenges in modeling, tokenization, and evaluation.\n\
+    Our analysis shows that writing system diversity reveals structural biases embedded\
+    \ in current NLP pipelines. We conclude by identifying key open challenges and\
+    \ outlining directions for future research toward more inclusive, script-aware\
+    \ NLP approaches that better account for writing system variation."
+  attachments:
+  - file: 22_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: letan.dhcn@gmail.com
+    first_name: Ngoc Tan
+    institution: Universite du Quebec a Montreal
+    last_name: Le
+    name: Ngoc Tan Le
+    username: letan
+  - emails: traore.mamady@courrier.uqam.ca
+    first_name: Mamady
+    institution: "Universit\xE9 du Qu\xE9bec \xE0 Montr\xE9al (UQAM)"
+    last_name: Traore
+    name: Mamady Traore
+    username: mamadytraore
+  - emails: ahumada_oliva.cristian@courrier.uqam.ca
+    first_name: Cristian
+    institution: "Universit\xE9 du Qu\xE9bec \xC0 Montreal"
+    last_name: Ahumada Oliva
+    name: Cristian Ahumada Oliva
+    username: crahumadao
+  - emails: fatiha.sadat@gmail.com
+    first_name: Fatiha
+    institution: UQAM
+    last_name: Sadat
+    name: Fatiha Sadat
+    username: sadatf
+  decision: Accept to main conference
+  end_page: 124
+  file: 22.pdf
+  id: '22'
+  num_pages: 7
+  start_page: 118
+  title: 'Indigenous Writing Systems Matter: Rethinking NLP beyond Alphabetic Bias
+    through Script-Aware Modeling'
+- abstract: 'Language archives contain valuable linguistic materials that are undigitized
+    and therefore difficult to access. Modern optical character recognition (OCR)
+    systems have great potential to make these collections more accessible, but there
+    are few system evaluations which can assess the quality of an OCR system specifically
+    for language archive materials. We present CoRSAL-OCR, an OCR evaluation dataset
+    of over 200 document pages with gold-standard transcriptions from two South Asian
+    languages: Bodo (written in Devanagari) and Garo (written in Latin script). Using
+    this dataset together with the 8-language AILLA-OCR benchmark, we evaluate four
+    OCR systems: Tesseract, Google Cloud Vision, Gemini 3 Flash, and Qwen3.5-27B (an
+    open-weight model). We find that vision language models (VLMs), when given appropriate
+    prompts, achieve the lowest error rates on these datasets. However, prompt design
+    has a large effect on VLM performance, with a detailed generic prompt reducing
+    CER by up to six-fold compared to a minimal prompt. We release our dataset at
+    https://github.com/larc-iu/corsal-ocr to support further research on OCR for language
+    archives.'
+  attachments:
+  - file: 23_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: lgessler@iu.edu
+    first_name: Luke
+    institution: Indiana University Bloomington
+    last_name: Gessler
+    name: Luke Gessler
+    username: lgessler
+  - emails: drew.naoki@gmail.com
+    first_name: Andrew
+    institution: The Woodlands College Park High School
+    last_name: Haynes
+    name: Andrew Haynes
+    username: ''
+  decision: Accept to main conference
+  end_page: 135
+  file: 23.pdf
+  id: '23'
+  num_pages: 11
+  start_page: 125
+  title: 'CoRSAL-OCR: Evaluating Zero-Shot OCR for Language Archive Materials'
+- abstract: 'Despite decades of progress in human language technology (HLT) and growing
+    research interest in endangered languages, practical uptake of HLT in documentary
+    linguistics workflows remains rare.  In this opinion piece, we report on a structured
+    dialogue among approximately twenty academics convened to diagnose why this gap
+    persists. Across all topics, we identify a recurring structural problem, which
+    we call the missing middle: despite the existence of many potentially useful HLTs,
+    the connective infrastructure necessary to make them genuinely accessible to linguists
+    and language communities does not exist. We report the details of our discussion
+    and make four specific recommendations for how those active in language documentation
+    and HLT research might orient their future work.'
+  attachments:
+  - file: 24_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: lgessler@iu.edu
+    first_name: Luke
+    institution: Indiana University Bloomington
+    last_name: Gessler
+    name: Luke Gessler
+    username: lgessler
+  - emails: antonis@gmu.edu
+    first_name: Antonios
+    institution: George Mason University
+    last_name: Anastasopoulos
+    name: Antonios Anastasopoulos
+    username: aanastas
+  - emails: sandrauderset@gmail.com
+    first_name: Sandra
+    institution: University of Bern
+    last_name: Auderset
+    name: Sandra Auderset
+    username: ''
+  - emails: tim.bodt@tcd.ie
+    first_name: Timotheus
+    institution: Trinity College Dublin
+    last_name: Bodt
+    name: Timotheus Bodt
+    username: ''
+  - emails: schellia@iu.edu
+    first_name: Shobhana
+    institution: Indiana University Bloomington
+    last_name: Chelliah
+    name: Shobhana Chelliah
+    username: ''
+  - emails: alterfero@gmail.com
+    first_name: Sebastien
+    institution: University of French Polynesia
+    last_name: Christian
+    name: Sebastien Christian
+    username: alterfero
+  - emails: maxime.fily@tutanota.com
+    first_name: Maxime
+    institution: INALCO
+    last_name: Fily
+    name: Maxime Fily
+    username: maxime-fily
+  - emails: herrera@lipn.univ-paris13.fr
+    first_name: Santiago
+    institution: Universite Sorbonne Paris Nord, LIPN, CNRS, UMR 7030
+    last_name: Herrera
+    name: Santiago Herrera
+    username: sherrera
+  - emails: eva.scheel-huber@uni-koeln.de
+    first_name: Eva
+    institution: University of Cologne
+    last_name: Huber
+    name: Eva Huber
+    username: eva.huber
+  - emails: sharid.loaiciga@gu.se
+    first_name: Sharid
+    institution: University of Gothenburg
+    last_name: Loaiciga
+    name: Sharid Loaiciga
+    username: sharidloaiciga
+  - emails: mm986@cam.ac.uk
+    first_name: Marieke
+    institution: University of Cambridge
+    last_name: Meelen
+    name: Marieke Meelen
+    username: meelenm
+  - emails: robert@ling.su.se
+    first_name: Robert
+    institution: Department of Linguistics, Stockholm University
+    last_name: "\xD6stling"
+    name: "Robert \xD6stling"
+    username: robost
+  - emails: alexis.palmer@colorado.edu
+    first_name: Alexis
+    institution: University of Colorado Boulder
+    last_name: Palmer
+    name: Alexis Palmer
+    username: apalmer
+  - emails: eline.visser@lingfil.uu.se
+    first_name: Eline
+    institution: Uppsala University
+    last_name: Visser
+    name: Eline Visser
+    username: ''
+  decision: Accept to main conference
+  end_page: 147
+  file: 24.pdf
+  id: '24'
+  num_pages: 12
+  start_page: 136
+  title: 'The Missing Middle: Language Documentation Needs Better Infrastructure,
+    Not Better Models'
+- abstract: 'We investigate how training languages should be selected for cross-lingual
+    IPA ASR on unseen languages. Using Common Voice audio and Vox Communis phonetic
+    transcripts, we train multilingual IPA-based ASR models for Upper Sorbian, Luganda,
+    and Tatar under three linguistically motivated selection strategies: genealogical
+    relatedness, geographic proximity, and phonological inventory overlap. We compare
+    these strategies to a random baseline and evaluate performance with phone error
+    rate. Linguistically informed selection generally improves transfer, but no single
+    strategy is consistently optimal. Geographic proximity performs best for Luganda,
+    phonological overlap is slightly best for Tatar, and none of the proposed strategies
+    outperform random selection for Upper Sorbian. The results suggest that linguistic
+    similarity aids low-resource ASR transfer, but that the most useful dimension
+    of similarity varies by target language.'
+  attachments:
+  - file: 25_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: jliebl@gmu.edu
+    first_name: J. Elizabeth
+    institution: George Mason University
+    last_name: Liebl
+    name: J. Elizabeth Liebl
+    username: jliebl
+  - emails: schamb3@gmu.edu
+    first_name: Summer
+    institution: George Mason University
+    last_name: Chambers
+    name: Summer Chambers
+    username: schamb3
+  - emails: mkelle21@gmu.edu
+    first_name: Matthew
+    institution: George Mason University
+    last_name: Kelley
+    name: Matthew Kelley
+    username: mckelley
+  - emails: gwalthe@gmu.edu
+    first_name: "G\xE9raldine"
+    institution: George Mason University
+    last_name: Walther
+    name: "G\xE9raldine Walther"
+    username: gwalther
+  decision: Accept to main conference
+  end_page: 156
+  file: 25.pdf
+  id: '25'
+  num_pages: 9
+  start_page: 148
+  title: Aspects of Selecting the Right ASR Training Languages for Under-Resourced
+    Languages
+- abstract: "In-context learning (ICL) enables ASR models to transcribe unseen languages\
+    \ by conditioning on a handful of audio-transcript pairs at inference time, with\
+    \ no fine-tuning. This is appealing for language documentation, where transcribed\
+    \ data is scarce and recording conditions vary across sessions. We evaluate ICL\
+    \ on Pan\xE3ra (Northern J\xEA, Brazil), a language with a complex practical orthography\
+    \ in which diacritics encode phonemic contrasts, across seven fieldwork recordings\
+    \ varying in speaker, narrative, and recording context. We find substantial within-language\
+    \ variation in transcription accuracy unexplained by any single recording-level\
+    \ factor, and show that diacritics are a systematic bottleneck with pronounced\
+    \ differences across diacritic types. An orthographic manipulation experiment\
+    \ further shows that how diacritics are represented in context transcriptions\
+    \ substantially affects model performance. These results highlight orthographic\
+    \ complexity and recording-level variation as key practical challenges for ICL-assisted\
+    \ fieldwork transcription."
+  attachments:
+  - file: 27_metadata.txt
+    type: Supplementary Material
+  - file: 27_LaTeXSource.zip
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: liangsy@uw.edu
+    first_name: Siyu
+    institution: University of Washington
+    last_name: Liang
+    name: Siyu Liang
+    username: liangsy
+  - emails: myriam.lapierre2@mcgill.ca
+    first_name: Myriam
+    institution: McGill University
+    last_name: Lapierre
+    name: Myriam Lapierre
+    username: ''
+  - emails: levow@uw.edu
+    first_name: G i n a - A n n e
+    institution: University of Washington
+    last_name: Levow
+    name: G i n a - A n n e Levow
+    username: levow
+  decision: Accept to main conference
+  end_page: 166
+  file: 27.pdf
+  id: '27'
+  num_pages: 10
+  start_page: 157
+  title: "Bottlenecks of In-Context Learning for Fieldwork ASR: A Case-study of Pan\xE3\
+    ra"
+- abstract: This paper presents the development of an online multimodal corpus toolkit
+    designed for data-driven language learning in Hawaiian. The toolkit supports corpus
+    linguistics analyses including concordance/KWIC (Key Word In Context) searches,
+    frequency analysis, collocation analyses, and complex queries with n-grams and
+    regex pattern matching. Specifically designed for educators, students, and parents
+    within the Hawaiian community, this easy-to-use tool facilitates a data-driven
+    language learning process by enabling users to explore authentic language data,
+    identify patterns, and develop deeper understanding of Hawaiian language structures
+    through computational methods. By integrating corpus-based approaches into language
+    education, this toolkit contributes significantly to preserving and promoting
+    Hawaiian language learning and supports the broader community's efforts in language
+    revitalization.
+  attachments:
+  - file: 29_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: long paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: jwinkie@hawaii.edu
+    first_name: Joseph
+    institution: University of Hawaii at Hilo
+    last_name: Winkie
+    name: Joseph Winkie
+    username: jwinkie
+  - emails: michol@hawaii.edu
+    first_name: Michol
+    institution: "University of Hawai\u02BBi at M\u0101noa"
+    last_name: Miller
+    name: Michol Miller
+    username: mmmiller
+  - emails: wswu@hawaii.edu
+    first_name: Winston
+    institution: University of Hawaii at Hilo
+    last_name: Wu
+    name: Winston Wu
+    username: wswu
+  decision: Accept to main conference
+  end_page: 176
+  file: 29.pdf
+  id: '29'
+  num_pages: 10
+  start_page: 167
+  title: Developing A Hawaiian Corpus Toolkit for Data-Driven Language Learning
+- abstract: "Voice Activity Detection (VAD) is the first step in a workflow intended\
+    \ for the automated transcription of Indigenous and low-resource languages. However,\
+    \ VAD's effectiveness when detecting voices in fieldwork settings remains untested.\
+    \ Fieldwork recordings have very different noise and interference conditions from\
+    \ the datasets that mainstream VAD models have been trained for, and so they might\
+    \ fail when confronted with this type of linguistic data. This paper tests different\
+    \ algorithms using data from two typologically distinct Indigenous languages:\
+    \ Bribri from Costa Rica and Cook Islands M\u0101ori from Polynesia. We compare\
+    \ energy-based methods (PyDub), GMM-based methods (WebRTC VAD), and two neural-network\
+    \ based methods (Silero and SpeechBrain) against human-annotated transcriptions.\
+    \ Our results indicate that hybrid architectures like that of SpeechBrain obtain\
+    \ the best results (89\\% accuracy for Bribri and 94\\% for Cook Islands M\u0101\
+    ori). However, no system performed well when tagging non-speech segments, which\
+    \ might indicate a bias towards marking the natural noise in a fieldwork setting\
+    \ as a false-positive for voice. With these findings we hope to inform the selection\
+    \ of VAD tools when implementing ASR workflows."
+  attachments:
+  - file: 32_metadata.txt
+    type: Supplementary Material
+  attributes:
+    paper_type: short paper
+    presentation_type: N/A
+    submitted_area: academic
+  authors:
+  - emails: rolando.a.coto.solano@dartmouth.edu
+    first_name: Rolando
+    institution: Dartmouth College
+    last_name: C o t o - S o l a n o
+    name: Rolando C o t o - S o l a n o
+    username: rolandocotosolano
+  - emails: mikaela.browning.26@dartmouth.edu
+    first_name: Mikaela
+    institution: Dartmouth College
+    last_name: Browning
+    name: Mikaela Browning
+    username: ''
+  - emails: thomas.r.corrado.25@dartmouth.edu
+    first_name: Thomas
+    institution: Dartmouth College
+    last_name: Corrado
+    name: Thomas Corrado
+    username: ''
+  - emails: ake.nicholas@auckland.ac.nz
+    first_name: Sally Akevai
+    institution: University of Auckland
+    last_name: Nicholas
+    name: Sally Akevai Nicholas
+    username: akevai
+  decision: Accept to main conference
+  end_page: 184
+  file: 32.pdf
+  id: '32'
+  num_pages: 8
+  start_page: 177
+  title: Voice Activation Detection for Transcription of Indigenous Languages

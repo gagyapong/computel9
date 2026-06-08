@@ -1,0 +1,35 @@
+SubmissionNumber#=%=#17
+FinalPaperTitle#=%=#Annotation Tools for Language Documentation: A Survey of Capabilities, Gaps, and Morphological Support
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#13
+CopyrightSigned#=%=#Changbing Yang
+JobTitle#==#
+Organization#==#
+Abstract#==#Annotation tools are foundational infrastructure for language documentation, yet few comprehensive surveys have evaluated the tool landscape specifically from a documentary linguistics perspective. We survey 98 annotation tools across dimensions critical to language documentation workflows: annotation support, collaboration features, active learning, cost and openness, and institutional sustainability. Of the 44 tools both free and accessible for evaluation, only 15 support morpheme segmentation and glossing, and only 6 combine morphological annotation with remote collaboration at no cost. We identify a structural gap between the current tools and the requirements of field linguists working with endangered and Indigenous languages. While many NLP tools prioritize scalable annotation for high-resource settings, documentary linguists need interlinear glossed text (IGT) support and community-accessible interfaces. We taxonomise the tool landscape, present a multi-dimensional feature matrix, suggest current tools for language documentation, and conclude with concrete recommendations for tool developers and the documentary linguistics community.
+Author{1}{Firstname}#=%=#Changbing
+Author{1}{Lastname}#=%=#Yang
+Author{1}{Username}#=%=#ycblena
+Author{1}{Orcid}#=%=#
+Author{1}{Email}#=%=#cyang33@mail.ubc.ca
+Author{1}{Affiliation}#=%=#University of British Columbia
+Author{2}{Firstname}#=%=#PT
+Author{2}{Lastname}#=%=#Anderson
+Author{2}{Username}#=%=#revitalizationtech
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#revitalizationtech@gmail.com
+Author{2}{Affiliation}#=%=#Revitalization Technology
+Author{3}{Firstname}#=%=#Godfred
+Author{3}{Lastname}#=%=#Agyapong
+Author{3}{Username}#=%=#gagyapong
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#gagyapong@ufl.edu
+Author{3}{Affiliation}#=%=#University of Florida
+Author{4}{Firstname}#=%=#Sarah
+Author{4}{Lastname}#=%=#Moeller
+Author{4}{Username}#=%=#sarahrm
+Author{4}{Orcid}#=%=#https://orcid.org/my-orcid?orcid=0000-0003-3612-2811
+Author{4}{Email}#=%=#smoeller@ufl.edu
+Author{4}{Affiliation}#=%=#University of Florida
+
+==========
+èéáğö

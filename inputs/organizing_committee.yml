@@ -1,0 +1,19 @@
+- members:
+  - first_name: Godfred
+    institution: University of Florida
+    last_name: Agyapong
+  role: Proceedings Editor
+- members:
+  - first_name: Sarah
+    institution: University of Florida
+    last_name: Moeller
+  - first_name: Ali
+    institution: University of Colorado Boulder
+    last_name: Marashian
+  - first_name: Daisy
+    institution: University of British Columbia
+    last_name: Rosenblum
+  - first_name: Antti
+    institution: University of Alberta
+    last_name: Arppe
+  role: Program Chair

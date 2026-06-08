@@ -1,0 +1,27 @@
+SubmissionNumber#=%=#11
+FinalPaperTitle#=%=#Voices from the Margins: Modeling Linguistic Diversity in Spontaneous Speech for Low-Resource Languages
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#18
+CopyrightSigned#=%=#Vitthal Bhandari
+JobTitle#==#
+Organization#==#
+Abstract#==#We conduct Automatic speech recognition (ASR) experiments on the Common Voice Spontaneous Speech dataset by Mozilla Data Collective, consisting of 21 low-resource languages across four continents of the world. We fine-tune popular multilingual speech models on all languages of this dataset, and observe that while a single-best-model solution doesn't exist, the Massively Multilingual Speech model and Whisper achieve superior performance on certain languages. Through n-gram language modeling decoding experiments, we observe a significant improvement in error rate over greedy decoding by up to 27.3%. We follow our experiments with a close linguistic error analysis of the best performing models on Scots (sco) and Nubi (kcn) - two of the languages in our dataset, with very little prior audio and text modeling research. We highlight the morphosyntactic errors induced during speech recognition and perform a holistic analysis of these languages. We finally advocate for the importance of building efficient and accurate ASR tools for modeling speech in endangered languages with scarce resources, and their applications to language revitalization, language learning assistance, and accessibility.
+Author{1}{Firstname}#=%=#Vitthal
+Author{1}{Lastname}#=%=#Bhandari
+Author{1}{Username}#=%=#vitthalbhandari
+Author{1}{Orcid}#=%=#https://orcid.org/0000-0002-6628-5788
+Author{1}{Email}#=%=#vitthal1@uw.edu
+Author{1}{Affiliation}#=%=#University of Washington
+Author{2}{Firstname}#=%=#Tiya
+Author{2}{Lastname}#=%=#Kumar
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#tiyakr@uw.edu
+Author{2}{Affiliation}#=%=#University of Washington
+Author{3}{Firstname}#=%=#Katharine
+Author{3}{Lastname}#=%=#Mulhern
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#mulhernk@uw.edu
+Author{3}{Affiliation}#=%=#University of Washington
+
+==========
+èéáğö

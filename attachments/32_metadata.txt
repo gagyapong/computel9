@@ -1,0 +1,33 @@
+SubmissionNumber#=%=#32
+FinalPaperTitle#=%=#Voice Activation Detection for Transcription of Indigenous Languages
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#8
+CopyrightSigned#=%=#Rolando Coto-Solano
+JobTitle#==#
+Organization#==#
+Abstract#==#Voice Activity Detection (VAD) is the first step in a workflow intended for the automated transcription of Indigenous and low-resource languages. However, VAD's effectiveness when detecting voices in fieldwork settings remains untested. Fieldwork recordings have very different noise and interference conditions from the datasets that mainstream VAD models have been trained for, and so they might fail when confronted with this type of linguistic data. This paper tests different algorithms using data from two typologically distinct Indigenous languages: Bribri from Costa Rica and Cook Islands Māori from Polynesia. We compare energy-based methods (PyDub), GMM-based methods (WebRTC VAD), and two neural-network based methods (Silero and SpeechBrain) against human-annotated transcriptions. Our results indicate that hybrid architectures like that of SpeechBrain obtain the best results (89% accuracy for Bribri and 94% for Cook Islands Māori). However, no system performed well when tagging non-speech segments, which might indicate a bias towards marking the natural noise in a fieldwork setting as a false-positive for voice. With these findings we hope to inform the selection of VAD tools when implementing ASR workflows.
+Author{1}{Firstname}#=%=#Rolando
+Author{1}{Lastname}#=%=#Coto-Solano
+Author{1}{Username}#=%=#rolandocotosolano
+Author{1}{Orcid}#=%=#https://orcid.org/0000-0003-2100-1857
+Author{1}{Email}#=%=#rolando.a.coto.solano@dartmouth.edu
+Author{1}{Affiliation}#=%=#Dartmouth College
+Author{2}{Firstname}#=%=#Mikaela
+Author{2}{Lastname}#=%=#Browning
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#mikaela.browning.26@dartmouth.edu
+Author{2}{Affiliation}#=%=#Dartmouth College
+Author{3}{Firstname}#=%=#Thomas
+Author{3}{Lastname}#=%=#Corrado
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#thomas.r.corrado.25@dartmouth.edu
+Author{3}{Affiliation}#=%=#Dartmouth College
+Author{4}{Firstname}#=%=#Sally Akevai Tenamu
+Author{4}{Lastname}#=%=#Nicholas
+Author{4}{Username}#=%=#akevai
+Author{4}{Orcid}#=%=#https://orcid.org/0000-0001-7889-169X
+Author{4}{Email}#=%=#ake.nicholas@auckland.ac.nz
+Author{4}{Affiliation}#=%=#University of Auckland
+
+==========
+èéáğö

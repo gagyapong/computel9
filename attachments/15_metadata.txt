@@ -1,0 +1,45 @@
+SubmissionNumber#=%=#15
+FinalPaperTitle#=%=#Revitalising Endangered Languages and Cultural Heritage through Language Technology: A Pilot Study for Dzardzongke
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#8
+CopyrightSigned#=%=#Hannah M. Claus
+JobTitle#==#
+Organization#==#
+Abstract#==#In this short paper, we present the first prototype of a mobile application to help preserve and revitalise the endangered language and cultural heritage of the speakers of Dzardzongke, a Tibetic language spoken in South Mustang, Nepal. With this pilot study, we provide a collaborative and highly accessible solution to revitalisation that has potential for any community interested in preserving their language and culture.
+Author{1}{Firstname}#=%=#Hannah M.
+Author{1}{Lastname}#=%=#Claus
+Author{1}{Username}#=%=#hannahmclaus
+Author{1}{Orcid}#=%=#
+Author{1}{Email}#=%=#hmc78@cam.ac.uk
+Author{1}{Affiliation}#=%=#University of Cambridge
+Author{2}{Firstname}#=%=#Songbo
+Author{2}{Lastname}#=%=#Hu
+Author{2}{Username}#=%=#songbohu
+Author{2}{Orcid}#=%=#0000-0003-1695-459X
+Author{2}{Email}#=%=#sh2091@cam.ac.uk
+Author{2}{Affiliation}#=%=#University of Cambridge
+Author{3}{Firstname}#=%=#Emre
+Author{3}{Lastname}#=%=#Isik
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#sei31@cam.ac.uk
+Author{3}{Affiliation}#=%=#University of Cambridge
+Author{4}{Firstname}#=%=#Anna
+Author{4}{Lastname}#=%=#Korhonen
+Author{4}{Username}#=%=#anna.korhonen
+Author{4}{Orcid}#=%=#
+Author{4}{Email}#=%=#alk23@cam.ac.uk
+Author{4}{Affiliation}#=%=#University of Cambridge
+Author{5}{Firstname}#=%=#Kitty Wenying
+Author{5}{Lastname}#=%=#Liu
+Author{5}{Orcid}#=%=#
+Author{5}{Email}#=%=#wl399@cam.ac.uk
+Author{5}{Affiliation}#=%=#University of Cambridge
+Author{6}{Firstname}#=%=#Marieke
+Author{6}{Lastname}#=%=#Meelen
+Author{6}{Username}#=%=#meelenm
+Author{6}{Orcid}#=%=#0000-0003-0395-8372
+Author{6}{Email}#=%=#mm986@cam.ac.uk
+Author{6}{Affiliation}#=%=#University of Cambridge
+
+==========
+èéáğö

@@ -1,0 +1,37 @@
+SubmissionNumber#=%=#22
+FinalPaperTitle#=%=#Indigenous Writing Systems Matter: Rethinking NLP beyond Alphabetic Bias through Script-Aware Modeling
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#7
+CopyrightSigned#=%=#Fatiha Sadat
+JobTitle#==#
+Organization#==#
+Abstract#==#Natural Language Processing (NLP) has made significant progress in recent years, largely driven by large-scale pretrained models and vast textual and multimodal corpora. However, these advances remain unevenly distributed, disproportionately benefiting high-resource languages while Indigenous and endangered languages—especially those employing diverse and less widely supported writing systems—remain underrepresented. 
+This paper examines the role of writing system diversity in NLP, with a focus on Indigenous and endangered languages. We propose a theoretical framework that accounts for variation across writing systems and its implications for computational modeling. Specifically, we (i) provide an overview of writing system diversity, (ii) synthesize available computational resources, and (iii) present a structured analysis of challenges in modeling, tokenization, and evaluation.
+Our analysis shows that writing system diversity reveals structural biases embedded in current NLP pipelines. We conclude by identifying key open challenges and outlining directions for future research toward more inclusive, script-aware NLP approaches that better account for writing system variation.
+Author{1}{Firstname}#=%=#Ngoc Tan
+Author{1}{Lastname}#=%=#Le
+Author{1}{Username}#=%=#letan
+Author{1}{Orcid}#=%=#
+Author{1}{Email}#=%=#letan.dhcn@gmail.com
+Author{1}{Affiliation}#=%=#Universite du Quebec a Montreal
+Author{2}{Firstname}#=%=#Mamady
+Author{2}{Lastname}#=%=#Traore
+Author{2}{Username}#=%=#mamadytraore
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#traore.mamady@courrier.uqam.ca
+Author{2}{Affiliation}#=%=#Université du Québec à Montréal (UQAM)
+Author{3}{Firstname}#=%=#Cristian Eduardo
+Author{3}{Lastname}#=%=#Ahumada Oliva
+Author{3}{Username}#=%=#crahumadao
+Author{3}{Orcid}#=%=#
+Author{3}{Email}#=%=#ahumada_oliva.cristian@courrier.uqam.ca
+Author{3}{Affiliation}#=%=#Université du Québec À Montreal
+Author{4}{Firstname}#=%=#Fatiha
+Author{4}{Lastname}#=%=#Sadat
+Author{4}{Username}#=%=#sadatf
+Author{4}{Orcid}#=%=#0000-0002-9292-722X
+Author{4}{Email}#=%=#fatiha.sadat@gmail.com
+Author{4}{Affiliation}#=%=#UQAM
+
+==========
+èéáğö

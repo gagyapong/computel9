@@ -1,0 +1,23 @@
+SubmissionNumber#=%=#20
+FinalPaperTitle#=%=#Low-Resource Methods for Hawaiian Machine Translation
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#7
+CopyrightSigned#=%=#Winston Wu
+JobTitle#==#
+Organization#==#
+Abstract#==#This paper investigates the challenges of low-resource machine translation for ʻŌlelo Hawaiʻi (Hawaiian), a critically endangered Polynesian language. We compile a corpus of publicly available Hawaiian-English bitext and investigate the effectiveness of neural sequence-to-sequence models and large language models for translating Hawaiian. To address data scarcity, we employ various data augmentation techniques, including backtranslation, multilingual training using parallel corpora in related languages, and leveraging dictionary entries. Our experiments demonstrate that multilingual training significantly improves model performance, particularly when incorporating bitext from related Polynesian languages. Fine-tuned large language models were not able to outperform mBART, highlighting that smaller and simpler models are still relevant, especially in low-resource scenarios.
+Author{1}{Firstname}#=%=#Nolan
+Author{1}{Lastname}#=%=#Brophy
+Author{1}{Username}#=%=#nolanb
+Author{1}{Orcid}#=%=#
+Author{1}{Email}#=%=#nolanv@hawaii.edu
+Author{1}{Affiliation}#=%=#University of Hawaii at Hilo
+Author{2}{Firstname}#=%=#Winston
+Author{2}{Lastname}#=%=#Wu
+Author{2}{Username}#=%=#wswu
+Author{2}{Orcid}#=%=#https://orcid.org/0000-0002-5888-4836
+Author{2}{Email}#=%=#wswu@hawaii.edu
+Author{2}{Affiliation}#=%=#University of Hawaii at Hilo
+
+==========
+èéáğö

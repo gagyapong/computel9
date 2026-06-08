@@ -1,0 +1,29 @@
+SubmissionNumber#=%=#6
+FinalPaperTitle#=%=#Choosing an ASR model for Dënë Sųłıné: Navigating polysynthesis and unstandardized orthography
+ShortPaperTitle#=%=#
+NumberOfPages#=%=#11
+CopyrightSigned#=%=#Olga Kriukova
+JobTitle#==#
+Organization#==#
+Abstract#==#While several pre-trained multilingual models are actively used for fine-tuning on under-resourced and endangered languages, it remains unclear which architectures perform better and what factors explain their varying performance across languages. Although this question may be less pressing for languages with adequate resources, it is critical for endangered language communities, where limited time and funding to experiment with multiple model options are available (Jimerson et al., 2023). We compare the performance of two ASR architectures, Wav2Vec2 and Whisper, on a Dënë Sųłıné dataset. This language and dataset present several challenges common to under-resourced and endangered languages: unstandardized orthography, pronunciation variation, and phonological and morphosyntactic structures that differ from the major languages represented in the multilingual datasets used for pre-training large ASR models. Although Wav2Vec2 reportedly outperforms Whisper in low-resource settings (see e.g., Coto-Solano et al., 2024; Nahabwe et al., 2025; Williams et al., 2023), our study shows that Whisper yields significantly better results on the Dënë Sųłıné dataset. These findings suggest that model performance may depend not only on architecture, dataset size, or typological features of language, but also on dataset-specific characteristics. In our case, Whisper showed better adaptability to a dataset with inconsistent spelling and pronunciation. Further verification across similarly inconsistent datasets is required to assess the generalizability of this result.
+Author{1}{Firstname}#=%=#Olga
+Author{1}{Lastname}#=%=#Kriukova
+Author{1}{Username}#=%=#olk312
+Author{1}{Orcid}#=%=#0000-0002-9375-421X
+Author{1}{Email}#=%=#olk312@usask.ca
+Author{1}{Affiliation}#=%=#University of Saskatchewan
+Author{2}{Firstname}#=%=#Antti
+Author{2}{Lastname}#=%=#Arppe
+Author{2}{Username}#=%=#aarppe
+Author{2}{Orcid}#=%=#
+Author{2}{Email}#=%=#antti.arppe@iki.fi
+Author{2}{Affiliation}#=%=#University of Alberta
+Author{3}{Firstname}#=%=#Olga
+Author{3}{Lastname}#=%=#Lovick
+Author{3}{Username}#=%=#olovick
+Author{3}{Orcid}#=%=#https://orcid.org/ 0000-0001-5668-8789
+Author{3}{Email}#=%=#olga.lovick@usask.ca
+Author{3}{Affiliation}#=%=#University of Saskatchewan
+
+==========
+èéáğö
